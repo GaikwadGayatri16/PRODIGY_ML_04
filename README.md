@@ -14,6 +14,8 @@ The model classifies different hand gestures from image data using:
 
 The system can recognize multiple hand gestures and can be extended for gesture-based human-computer interaction and control systems.
 
+This project focuses on image-based hand gesture recognition. The trained model can be extended for real-time webcam-based gesture control systems and human-computer interaction applications.
+
 ---
 
 ## Dataset
